@@ -14,6 +14,9 @@
 - 新增 `splitFsurl(fsurl)`：识别 `URL|secret` 写法（`|` 之后是签名密钥）
 - `PostToFS` → `PostToFeiShu` / `PostToFeiShuv2` 增加 `secret` 参数；有 secret 时请求体加 `timestamp` + `sign` 两个顶层字段（v1、v2 卡片都支持）
 - **开关**：`alert_router.fs_secret`（新字段）非空 → 签名；为空 → 走默认不签名。也可在 `sys_config.fsurl` 里写 `URL|secret` 生效
+<img width="1500" height="1000" alt="shot_router_edit_masked-20261220004928-ptyjuim" src="https://github.com/user-attachments/assets/9416662f-7b81-44ec-9cb7-57314f78d43b" />
+
+
 
 ### 2. 告警路由界面增加「飞书签名校验 Secret」
 
