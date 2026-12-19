@@ -1,8 +1,6 @@
 # PrometheusAlert 6.0.0（WeiHua 新增）说明与变更
 
 > 基于 feiyu563/PrometheusAlert **v5.0.0** 源码包改造，本地版本号标为 **6.0.0（By WeiHua 新增）** 。
-> 部署主机：10.1.1.223（monitor-ubuntu）｜镜像：`harbor.freedom.us.kg:11111/prometheusalert/prometheusalert:6.0.0`
-> Web：`http://10.1.1.223:8060/`（prometheusalert / prometheusalert）
 
 ## 一、为什么会出现 6.0.0
 
